@@ -68,3 +68,10 @@ MySQL Workbench · SQL · Power BI Desktop · DAX · Power Query
 ## Reproducing the work
 
 Import the Olist source tables into MySQL, then review `SQL/01_Data_Cleaning.sql` and `SQL/02_Analysis_Views_and_EDA.sql` in order. **The SQL scripts preserve the original analysis workflow; they are not idempotent migrations** and may require adjustment if objects already exist. Power BI's imported MySQL connection must be updated for a different machine.
+
+
+
+## Dataset Source
+
+This project uses the **Brazilian E-Commerce Public Dataset by Olist**, available on Kaggle. **Source:** [Olist Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) The analysis uses five datasets covering customers, orders, order items, products, and product category translations. The original CSV files are not included in this repository. They can be downloaded from the source above.
+  
