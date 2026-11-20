@@ -53,7 +53,6 @@ The editable Power BI report is in [`PowerBI_Dashboard/brazilliance_ecommerce_da
 ## Repository structure
 
 ```text
-Data/                             Original Olist CSV files
 PowerBI_Dashboard/                Editable PBIX and exported PDF
 SQL/                              3 documented SQL scripts and notes
 dashboard.png                     Dashboard preview
