@@ -47,7 +47,7 @@ The editable Power BI report is in [`PowerBI_Dashboard/brazilliance_ecommerce_da
 - Delivered-order product sales are `SUM(price)` for `delivered` orders, excluding freight; this is **not payment-reconciled accounting revenue**.
 - Repeat-customer analysis uses **all recorded orders**, not delivered orders only.
 - SQL validation found **1,604 unmatched order-item rows** involving **611 distinct product IDs**, plus **13 product rows lacking a matching translation**. Counts were checked across all order statuses.
-- The named-category breakdown excludes unmatched categories; total completed sales and the Top 5 percentage denominator retain all completed order-item sales. Do not sum category-order counts as unique marketplace orders, because one order can include multiple categories.
+- The named-category breakdown excludes unmatched categories; total delivered-order product sales and the Top 5 percentage denominator retain all delivered-order item sales. Do not sum category-order counts as unique marketplace orders, because one order can include multiple categories.
 - Full methodology and caveats are in [`SQL/REVIEW_NOTES.md`](SQL/REVIEW_NOTES.md) and the portfolio case study.
 
 ## Repository structure
