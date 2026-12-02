@@ -16,12 +16,12 @@ The editable Power BI report is in [`PowerBI_Dashboard/brazilliance_ecommerce_da
 | Delivered orders | 96,478 |
 | Average order value | R$137.04 |
 | Repeat customer rate | 3.12% |
-| Top five category contribution to all Delivered-order product sales | 39.83% |
+| Top five category contribution to all delivered-order product sales | 39.83% |
 
 ## Business questions
 
-1. Where are completed sales concentrated geographically?
-2. How do completed sales vary by month?
+1. Where are delivered-order product sales concentrated geographically?
+2. How do delivered-order product sales vary by month?
 3. Which product categories lead in sales value?
 4. How common are repeat customers and how frequently do they order?
 5. What share of Delivered-order product sales comes from the five leading categories?
@@ -37,8 +37,8 @@ The editable Power BI report is in [`PowerBI_Dashboard/brazilliance_ecommerce_da
 
 ## Main findings
 
-- SP had the highest Delivered-order product sales, followed by RJ and MG.
-- The five leading categories generated **R$5,266,320.62** in Delivered-order product sales.
+- SP had the highest delivered-order product sales, followed by RJ and MG.
+- The five leading categories generated **R$5,266,320.62** in delivered-order product sales.
 - **2,997 of 96,096** unique customers were repeat customers (**3.12%**); **91.59%** of repeat customers placed exactly two recorded orders.
 - Top-five contribution is **39.83% of all Delivered-order product sales**, compared with **40.36% of category-matched sales** in the original SQL analysis.
 
