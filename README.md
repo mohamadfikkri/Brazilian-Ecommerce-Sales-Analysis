@@ -12,11 +12,11 @@ The editable Power BI report is in [`PowerBI_Dashboard/brazilliance_ecommerce_da
 
 | Metric | Value |
 |---|---:|
-| Completed product sales | R$13,221,498.11 |
-| Completed orders | 96,478 |
+| Delivered-order product sales | R$13,221,498.11 |
+| Delivered orders | 96,478 |
 | Average order value | R$137.04 |
 | Repeat customer rate | 3.12% |
-| Top five category contribution to all completed product sales | 39.83% |
+| Top five category contribution to all Delivered-order product sales | 39.83% |
 
 ## Business questions
 
@@ -24,7 +24,7 @@ The editable Power BI report is in [`PowerBI_Dashboard/brazilliance_ecommerce_da
 2. How do completed sales vary by month?
 3. Which product categories lead in sales value?
 4. How common are repeat customers and how frequently do they order?
-5. What share of completed product sales comes from the five leading categories?
+5. What share of Delivered-order product sales comes from the five leading categories?
 
 ## Data workflow
 
@@ -37,14 +37,14 @@ The editable Power BI report is in [`PowerBI_Dashboard/brazilliance_ecommerce_da
 
 ## Main findings
 
-- SP had the highest completed product sales, followed by RJ and MG.
-- The five leading categories generated **R$5,266,320.62** in completed product sales.
+- SP had the highest Delivered-order product sales, followed by RJ and MG.
+- The five leading categories generated **R$5,266,320.62** in Delivered-order product sales.
 - **2,997 of 96,096** unique customers were repeat customers (**3.12%**); **91.59%** of repeat customers placed exactly two recorded orders.
-- Top-five contribution is **39.83% of all completed product sales**, compared with **40.36% of category-matched sales** in the original SQL analysis.
+- Top-five contribution is **39.83% of all Delivered-order product sales**, compared with **40.36% of category-matched sales** in the original SQL analysis.
 
 ## Important definitions and limitations
 
-- Completed product sales are `SUM(price)` for `delivered` orders, excluding freight; this is **not payment-reconciled accounting revenue**.
+- Delivered-order product sales are `SUM(price)` for `delivered` orders, excluding freight; this is **not payment-reconciled accounting revenue**.
 - Repeat-customer analysis uses **all recorded orders**, not delivered orders only.
 - SQL validation found **1,604 unmatched order-item rows** involving **611 distinct product IDs**, plus **13 product rows lacking a matching translation**. Counts were checked across all order statuses.
 - The named-category breakdown excludes unmatched categories; total completed sales and the Top 5 percentage denominator retain all completed order-item sales. Do not sum category-order counts as unique marketplace orders, because one order can include multiple categories.
